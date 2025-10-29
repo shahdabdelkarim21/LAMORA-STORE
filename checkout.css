@@ -1,0 +1,70 @@
+body {
+  font-family: "Cairo", sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background: #f9f9f9;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #c97bff;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding-top: 30px;
+}
+
+h2, h3 {
+  color: #444;
+  text-align: center;
+}
+
+.order-summary, .checkout-form {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.checkout-form input, .checkout-form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.btn {
+  background: #c97bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b25ee0;
+}
+
+.confirmation {
+  text-align: center;
+  background: #e8ffe8;
+  border: 1px solid #9ae19a;
+  border-radius: 15px;
+  padding: 20px;
+}
